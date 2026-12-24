@@ -1,0 +1,3 @@
+core_rust/target/
+py_bridge/.venv/
+.DS_Store
