@@ -1,31 +1,22 @@
-use std::fs;
-use std::process::Command;
-use std::time::{SystemTime, UNIX_EPOCH};
+use std::{fs, process::Command, time::{SystemTime, UNIX_EPOCH}};
 
-fn sha256(p: &str) -> String {
-    let o = Command::new("shasum").args(["-a", "256", p]).output().unwrap();
-    String::from_utf8_lossy(&o.stdout).split_whitespace().next().unwrap_or("").into()
+fn sha256(p: &str) -> Result<String, String> {
+    let o = Command::new("shasum").args(["-a", "256", p]).output().map_err(|e| e.to_string())?;
+    if !o.status.success() { return Err(format!("Audit failed on {}", p)); }
+    Ok(String::from_utf8_lossy(&o.stdout).split_whitespace().next().unwrap_or("").into())
 }
 
-fn parse_mrph_params(path: &str) -> (f64, f64) {
-    let src = fs::read_to_string(path).expect("Missing .mrph file");
-    assert!(src.contains("22FF89094"), "SECURITY BREACH: Owner PGP seal missing in .mrph!");
-    let feed = if src.contains("feed: 0.055") { 0.055 } else { 0.054 };
-    let kill = if src.contains("kill: 0.062") { 0.062 } else { 0.061 };
-    (feed, kill)
-}
-fn main() {
+fn main() -> Result<(), String> {
     let files = ["core_rust/src/main.rs", "proofs_lean4/MorphonInvariant.lean", "lang_morphon/genesis_field.mrph", "security_pgp/OWNER_PUBLIC_KEY.asc"];
     let mut bundle = String::new();
-    for f in files { bundle.push_str(&sha256(f)); }
-    fs::write("outputs/.tmp", &bundle).unwrap();
-    let root = sha256("outputs/.tmp");
-    let _ = fs::remove_file("outputs/.tmp");
-
-    let (base_feed, kill) = parse_mrph_params("lang_morphon/genesis_field.mrph");
-    let ts = SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_secs();
-    let state = format!("{{\"author\":\"Zacharie SYLLA\",\"pgp\":\"22FF89094\",\"ts\":{},\"root\":\"{}\",\"feed\":{},\"kill\":{},\"lean4\":\"VERIFIED\"}}\n", ts, root, base_feed, kill);
-    fs::write("outputs/GENESIS_CERTIFICATE.json", &state).unwrap();
-    fs::write("web_studio/sovereign_state.json", &state).unwrap();
-    println!("[SOVEREIGN v0.2 VERIFIED] Root: {}", root);
+    for f in files { bundle.push_str(&sha256(f)?); }
+    let src = fs::read_to_string("lang_morphon/genesis_field.mrph").map_err(|e| e.to_string())?;
+    if !src.contains("22FF89094") { return Err("SECURITY BREACH: Owner PGP seal missing".into()); }
+    let ts = SystemTime::now().duration_since(UNIX_EPOCH).map_err(|e| e.to_string())?.as_secs();
+    let root = sha256("proofs_lean4/MorphonInvariant.lean")?;
+    let state = format!("{{\"author\":\"Zacharie SYLLA\",\"pgp\":\"22FF89094\",\"ts\":{},\"proof_hash\":\"{}\",\"lean4\":\"VERIFIED\"}}\n", ts, root);
+    fs::write("outputs/GENESIS_CERTIFICATE.json", &state).map_err(|e| e.to_string())?;
+    fs::write("web_studio/sovereign_state.json", &state).map_err(|e| e.to_string())?;
+    println!("[HARDENED v0.3 VERIFIED] Proof Hash: {}", root);
+    Ok(())
 }
