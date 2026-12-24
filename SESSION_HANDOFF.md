@@ -37,3 +37,7 @@ Read this file, check installed toolchains (`rustc`, `lean`, `python3`, `gpg`), 
 ## Desktop App & Neural-Shell Completed (2026-12-24)
 - Standalone macOS bundle `MORPHON-GENESIS.app` installed on Desktop & `/Applications`.
 - Autonomous `MORPHON NEURAL-SHELL v1.0` integrated into the 60 FPS workstation UI.
+
+## Sovereign Artifact Minting Completed (2026-12-24)
+- On-demand artifact generator `py_bridge/mint_artifact.py` created (zero background CPU drain).
+- Minted `ARTIFACT_1798109322.png` + PGP detached signature `.asc` bound to live BTC/USD and `en0` WiFi entropy.
