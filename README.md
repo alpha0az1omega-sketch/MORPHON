@@ -37,3 +37,10 @@ Today, generative AI produces static, unverified pixels disconnected from physic
 
 ---
 **Created & Cryptographically Signed by Zacharie SYLLA** (`alpha0az1omega@gmail.com`) — PGP: `22FF89094`
+
+---
+
+## Sovereign Ecosystem & Related Research
+* **Institutional Contagion Engine:** [AI Risk Sentinel — 3D/4D Volumetric Manifold](https://github.io)
+* **Scientific Publication (CERN / Zenodo):** [DOI: 10.5281/zenodo.25097860](https://doi.org)
+* **Architect & Principal Systems Researcher:** Zacharie SYLLA ([GitHub Profile](https://github.com))
