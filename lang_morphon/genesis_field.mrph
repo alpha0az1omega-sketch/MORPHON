@@ -1,0 +1,6 @@
+@manifest { owner: "Zacharie SYLLA", pgp: "22FF89094", self_verify: true }
+stream sensor_field {
+    physics.acoustic_entropy -> normalize(0.0, 1.0) as energy_in;
+    biology.turing_morphogen(feed: 0.055, kill: 0.062) as substrate;
+}
+agent active_observer { objective: minimize(free_energy(substrate, energy_in)) }
