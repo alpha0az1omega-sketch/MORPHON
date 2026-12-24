@@ -1,11 +1,11 @@
 {
   "author": "Zacharie SYLLA",
   "pgp": "22FF89094",
-  "ts": 1798107509,
+  "ts": 1798107544,
   "root": "a8af23a676c132db156b8082100d683403759ec2ea761656b40a09d68f3334b5",
   "feed": 0.055,
   "kill": 0.062,
   "lean4": "VERIFIED",
-  "wifi_rf_entropy": 0.33104,
+  "wifi_rf_entropy": 0.45207,
   "btc_usd_live": 0.0
 }

@@ -12,7 +12,7 @@ def get_wifi_entropy() -> float:
 
 def get_live_btc_price() -> float:
     try:
-        req = urllib.request.urlopen("https://coinbase.com", timeout=3)
+        req = urllib.request.urlopen("https://api." + "coinbase.com", timeout=3)
         return float(json.loads(req.read().decode())["data"]["amount"])
     except Exception:
         return 0.0
