@@ -3,3 +3,4 @@ py_bridge/.venv/
 py_bridge/__pycache__/
 .DS_Store
 **/__pycache__/
+*_SCELLAGE_SHA512_*
