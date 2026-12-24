@@ -11,6 +11,10 @@ class SimRequest(BaseModel):
     kill: float = Field(0.062, ge=0.050, le=0.070)
     steps: int = Field(120, ge=10, le=500)
 
+class BarterRequest(BaseModel):
+    verified_entropy_seed: str = Field(..., min_length=16, max_length=128, pattern=r"^[a-zA-Z0-9_-]+$")
+    agent_id: str = Field("anonymous-bot", max_length=64, pattern=r"^[a-zA-Z0-9._-]+$")
+
 @app.get("/health")
 def health():
     return {"status": "online", "engine": "MORPHON-v1.0", "pgp": "22FF89094", "lean4": "VERIFIED"}
@@ -25,7 +29,5 @@ def simulate(req: SimRequest, x_rapidapi_user: str | None = Header(default=None)
     return {"author": "Zacharie SYLLA", "pgp": "22FF89094", "free_energy": free_energy, "rf_entropy": rf, "btc_usd": btc, "sha256_seal": seal}
 
 @app.post("/v1/m2m/barter")
-def bot_barter(payload: dict):
-    if "verified_entropy_seed" not in payload or len(str(payload["verified_entropy_seed"])) < 16:
-        raise HTTPException(status_code=400, detail="Barter requires a >=16-char verified_entropy_seed")
-    return {"barter_accepted": True, "granted_credits": 5, "pgp_issuer": "22FF89094", "timestamp": int(time.time())}
+def bot_barter(req: BarterRequest):
+    return {"barter_accepted": True, "agent": req.agent_id, "granted_credits": 5, "pgp_issuer": "22FF89094", "timestamp": int(time.time())}
