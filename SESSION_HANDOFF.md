@@ -45,3 +45,7 @@ Read this file, check installed toolchains (`rustc`, `lean`, `python3`, `gpg`), 
 ## Era-3 Proof-of-Formal-Truth Engine Implemented (2026-12-24)
 - Dynamic Lean 4 theorem generator `py_bridge/era3_prover.py` built and executed.
 - Generates, compiles, and PGP-signs real-time mathematical truth blocks (`outputs/TRUTH_BLOCK_*.json`) in milliseconds.
+
+## Era-3 Cryptographic & Formal Consensus Chain Implemented (2026-12-24)
+- Built `py_bridge/era3_consensus_chain.py` linking SHA-256 hash chaining (Era 1) with Lean 4 formal proofs and PGP signatures (Era 3).
+- Verified chain execution and `--verify` network audit mode.
