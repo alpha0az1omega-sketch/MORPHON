@@ -28,3 +28,8 @@ Read this file, check installed toolchains (`rustc`, `lean`, `python3`, `gpg`), 
 - 60 FPS Interactive Scientific Web Studio built (`web_studio/index.html`) with live mic acoustic sensor & financial shockwave perturbation.
 - Python `.venv` hardware entropy bridge created (`py_bridge/live_telemetry.py`).
 - Universal cryptographic & Lean 4 audit script (`VERIFY_AUTHORSHIP.sh`) + PGP detached signature (`.asc`) verified.
+
+## Final Release Ready (2026-12-24)
+- English `README.md` finalized.
+- `VERIFY_AUTHORSHIP.sh` passes Lean 4 + GnuPG detached signature (`22FF89094`) + Rust SHA-256 self-audit.
+- Ready for GitHub publication (`git remote add origin <URL> && git push -u origin master`).
