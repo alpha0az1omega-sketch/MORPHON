@@ -1,0 +1,9 @@
+{
+  "era": 3,
+  "ts": 1798110504,
+  "prev_hash": "47d66ba29deb1ceeea2de60ddbb9dffaddcce19778621865804c2b336aee0252",
+  "lean_proof": "proofs_lean4/generated/ChainBlock_1798110504.lean",
+  "btc_usd": 48179.64,
+  "wifi_rf": 0.30796,
+  "pgp": "22FF89094"
+}
