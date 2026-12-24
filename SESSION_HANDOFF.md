@@ -33,3 +33,7 @@ Read this file, check installed toolchains (`rustc`, `lean`, `python3`, `gpg`), 
 - English `README.md` finalized.
 - `VERIFY_AUTHORSHIP.sh` passes Lean 4 + GnuPG detached signature (`22FF89094`) + Rust SHA-256 self-audit.
 - Ready for GitHub publication (`git remote add origin <URL> && git push -u origin master`).
+
+## Desktop App & Neural-Shell Completed (2026-12-24)
+- Standalone macOS bundle `MORPHON-GENESIS.app` installed on Desktop & `/Applications`.
+- Autonomous `MORPHON NEURAL-SHELL v1.0` integrated into the 60 FPS workstation UI.
