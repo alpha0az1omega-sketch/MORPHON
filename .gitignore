@@ -1,3 +1,4 @@
 core_rust/target/
 py_bridge/.venv/
+py_bridge/__pycache__/
 .DS_Store
