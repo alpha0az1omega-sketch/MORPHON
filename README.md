@@ -41,6 +41,6 @@ Today, generative AI produces static, unverified pixels disconnected from physic
 ---
 
 ## Sovereign Ecosystem & Related Research
-* **Institutional Contagion Engine:** [AI Risk Sentinel — 3D/4D Volumetric Manifold](https://github.io)
-* **Scientific Publication (CERN / Zenodo):** [DOI: 10.5281/zenodo.25097860](https://doi.org)
-* **Architect & Principal Systems Researcher:** Zacharie SYLLA ([GitHub Profile](https://github.com))
+* **Institutional Contagion Engine:** [AI Risk Sentinel — 3D/4D Volumetric Manifold](https://alpha0az1omega-sketch.github.io/ai-risk-sentinel-showcase/)
+* **Scientific Publication (CERN / Zenodo):** [DOI: 10.5281/zenodo.25097860](https://doi.org/10.5281/zenodo.25097860)
+* **Architect & Principal Systems Researcher:** Zacharie SYLLA ([GitHub Profile](https://github.com/alpha0az1omega-sketch))
