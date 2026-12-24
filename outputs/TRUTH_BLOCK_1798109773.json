@@ -1,0 +1,9 @@
+{
+  "era": 3,
+  "consensus": "Proof-of-Formal-Truth",
+  "lean_file": "proofs_lean4/generated/TruthBlock_1798109773.lean",
+  "verify_ms": 3712.13,
+  "btc_usd": 48222.51,
+  "wifi_entropy": 0.48518,
+  "owner_pgp": "22FF89094"
+}

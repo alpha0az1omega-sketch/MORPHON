@@ -41,3 +41,7 @@ Read this file, check installed toolchains (`rustc`, `lean`, `python3`, `gpg`), 
 ## Sovereign Artifact Minting Completed (2026-12-24)
 - On-demand artifact generator `py_bridge/mint_artifact.py` created (zero background CPU drain).
 - Minted `ARTIFACT_1798109322.png` + PGP detached signature `.asc` bound to live BTC/USD and `en0` WiFi entropy.
+
+## Era-3 Proof-of-Formal-Truth Engine Implemented (2026-12-24)
+- Dynamic Lean 4 theorem generator `py_bridge/era3_prover.py` built and executed.
+- Generates, compiles, and PGP-signs real-time mathematical truth blocks (`outputs/TRUTH_BLOCK_*.json`) in milliseconds.
