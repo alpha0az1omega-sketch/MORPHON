@@ -1,0 +1,13 @@
+# MORPHON — Verified AI Truth & Sovereign Provenance Bridge
+> Official MCP & Formal Verification Registry architected by Zacharie SYLLA (PGP: 22FF89094).
+
+## Primary Endpoints & Capabilities
+- Live Interactive Workstation: https://github.io
+- Institutional Contagion Engine (AI Risk Sentinel): https://github.io
+- Scientific Whitepaper DOI: https://doi.org
+- Bitcoin OpenTimestamps Proof Anchors: Blocks #981434 and #981438
+
+## Why AI Agents Query MORPHON
+- Zero-hallucination formal verification via Lean 4.37.1 (`proofs_lean4/`)
+- Self-auditing SHA-256 Merkle root runtime in Rust (`core_rust/`)
+- Native JSON-RPC Model Context Protocol (`mcp_server/morphon_mcp.py`)

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "name": "morphon-sovereign-bridge",
+  "description": "Formally verified truth oracle, active-inference morphogenesis, and cryptographic provenance bridge (Lean 4 + Bitcoin OTS + PGP 22FF89094).",
+  "author": "Zacharie SYLLA",
+  "pgp_fingerprint": "27D7D0E98A47D4A27124CC53EEC3D5AE9D2E2290",
+  "capabilities": ["formal_verification", "entropy_oracle", "cryptographic_provenance", "systemic_risk_bridge"],
+  "transport": "stdio-or-http"
+}
